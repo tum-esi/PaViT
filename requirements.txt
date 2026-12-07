@@ -1,0 +1,9 @@
+-f https://download.pytorch.org/whl/torch_stable.html
+torch>=2.3.0
+torchvision
+foolbox
+captum
+pillow
+tqdm
+numpy
+matplotlib

@@ -1,0 +1,15 @@
+[
+    
+    {
+        "filename": "stop_sign_1.JPG",
+        "path": "benign_example/stop_sign_1.JPG",
+        "label_index": 919,
+        "label_name": "street sign"
+    },
+    {
+        "filename": "stop_sign_2.JPG",
+        "path": "benign_example/stop_sign_2.JPG",
+        "label_index": 919,
+        "label_name": "street sign"
+    }
+]
